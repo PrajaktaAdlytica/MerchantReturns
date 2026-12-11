@@ -1,43 +1,26 @@
 export const team = {
   "name": "MerchantReturns",
   "title": "The people behind the returns review.",
-  "intro": "Merchant operations, policy and product design for reviewing return requests.",
+  "intro": "The perspectives behind MerchantReturns’s work on considered return decisions.",
+  "place": "Luxembourg City, Luxembourg",
   "people": [
     {
-      "id": "tess-morgan",
-      "name": "Tess Morgan",
-      "role": "Merchant operations lead",
-      "bio": "Brings the practical handoff between support teams and merchant reviewers into the workflow.",
-      "image": "/team-portraits/tess-morgan.webp",
-      "width": 1122,
-      "height": 1402
+      "id": "michele-krier",
+      "name": "Michèle Krier",
+      "role": "Merchant Operations Lead",
+      "bio": "Maps how customer support and merchant reviewers share the evidence behind a return request.",
+      "image": "/team-portraits/michele-krier.jpg",
+      "width": 508,
+      "height": 824
     },
     {
-      "id": "ravi-shah",
-      "name": "Ravi Shah",
-      "role": "Policy review lead",
-      "bio": "Makes policy clauses and unresolved eligibility questions easier for a reviewer to find.",
-      "image": "/team-portraits/ravi-shah.webp",
-      "width": 1122,
-      "height": 1402
-    },
-    {
-      "id": "ines-martins",
-      "name": "Inês Martins",
-      "role": "Product design lead",
-      "bio": "Designs how a return request, its policy and the next human action appear together.",
-      "image": "/team-portraits/ines-martins.webp",
-      "width": 1122,
-      "height": 1402
-    },
-    {
-      "id": "joel-freeman",
-      "name": "Joel Freeman",
-      "role": "Review workflow engineer",
-      "bio": "Builds the interaction that keeps the original request and reviewer notes easy to inspect.",
-      "image": "/team-portraits/joel-freeman.webp",
-      "width": 1122,
-      "height": 1402
+      "id": "tiago-redondo",
+      "name": "Tiago Redondo",
+      "role": "Policy Workflow Lead",
+      "bio": "Defines how the applicable policy, missing details, and proposed next actions can appear together for review.",
+      "image": "/team-portraits/tiago-redondo.jpg",
+      "width": 508,
+      "height": 824
     }
   ]
 };

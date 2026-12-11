@@ -390,7 +390,7 @@ function PilotCTA() {
 function Home() {
   return (
     <>
-      <VideoIntro />
+      {location.hash !== "#meet-the-team" && <VideoIntro />}
       <section id="atelier-hero" tabIndex={-1} className="hero hero-cinema" aria-label="The story of return ER-118">
         <div className="hero-copy">
           <span className="eyebrow hero-reveal">THE MERCHANT ATELIER</span>

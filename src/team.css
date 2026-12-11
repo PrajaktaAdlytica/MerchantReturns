@@ -68,3 +68,14 @@
 .portfolio-team .team-card:nth-child(even) { margin-block-start: 0; }
 .portfolio-team .team-identity .team-role { font-size: 13px; }
 }
+
+.portfolio-team .portfolio-team-location { color:var(--team-accent); font-size:.75rem; text-transform:uppercase; letter-spacing:.11em; margin:0 0 .7rem; }
+.portfolio-team .team-roster { grid-template-columns:repeat(2,minmax(0,1fr)); }
+.portfolio-team .team-card { align-content:start; }
+.portfolio-team .team-card .team-portrait { aspect-ratio:5 / 4; }
+.portfolio-team .team-profile { transition:background-color .24s ease,border-color .24s ease; }
+@media (hover:hover) and (pointer:fine) {
+  .portfolio-team .team-profile:hover { background:#f1e8dc; border-color:var(--team-accent); }
+}
+@media(max-width:680px) { .portfolio-team .team-roster { grid-template-columns:1fr; } .portfolio-team .team-card:nth-child(even) { margin-block-start:0; } }
+@media (prefers-reduced-motion:reduce) { .portfolio-team .team-profile { transition:none; } }
