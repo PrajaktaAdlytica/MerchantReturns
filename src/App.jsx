@@ -1,3 +1,4 @@
+import { HomeTeam, TeamPage } from './Team';
 import React, { useState, useEffect, useRef } from "react";
 import {
   ArrowRight,
@@ -198,6 +199,7 @@ function Footer() {
           <span className="eyebrow">COMPANY</span>
           {[
             ["About", "/about"],
+            ["Team", "/team/"],
             ["Trust & appeals", "/trust"],
             ["Journal", "/resources"],
             ["Policy matrix", "/resources/policy-matrix"],
@@ -2220,7 +2222,8 @@ export function App() {
   }, [path]);
   let page;
   const module = modules.find((m) => path === `/products/${m.slug}`);
-  if (path === "/") page = <Home />;
+  if (path === "/") page = <><Home /><HomeTeam /></>;
+  else if (path === "/team") page = <TeamPage />;
   else if (path === "/demo") page = <Demo />;
   else if (path === "/products") page = <Products />;
   else if (module) page = <ProductPage module={module} />;
